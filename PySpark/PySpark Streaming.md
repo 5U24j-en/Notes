@@ -171,16 +171,16 @@ df.writeStream.format("delta") \
 
 	- Now suppose Spark crashes while processing Batch 2.
 	- You'll have
-			`offsets/    
-			 `2`
-			`commits/    
-			 `0`   
-			 `1`
+		 - `offsets/    
+			-  `2`
+		- `commits/    
+			-  `0`   
+			-  `1`
 	- Notice:
-			`offsets/`
-			`2` 
-			`existscommits/`
-			`2` does NOT exist
+		- `offsets/`
+			- `2` 
+		- `existscommits/`
+			- `2` does NOT exist
 	- When Spark restarts, it sees:
         	`"Batch 2 was started but never committed."`
 
@@ -482,3 +482,97 @@ query.awaitTermination()
   
 > **Note:** Inside the `foreachBatch` function, each micro-batch is provided as a **regular Spark DataFrame**, allowing you to use all Spark batch APIs (`MERGE`, `UPDATE`, `DELETE`, `write`, `groupBy`, etc.).
 
+
+## Window Operation
+
+### 1) Tumbling Window
+-  ![](../attachments/Pasted%20image%2020260701174108.png)
+- Lets assume we have a table with columns 
+		- Color
+		- Event time
+- Table
+```sql
+INSERT INTO workspace.stream.windowtbl
+VALUES
+('red', '2025-01-01T11:01:00.000+00:00'),
+('green', '2025-01-01T11:01:00.000+00:00')
+```
+
+- Transformation
+```python
+import pyspark.sql.functions as F 
+df = df.groupBy("color", F.window("event_date", "10 minutes")).agg(F.count(F.lit(1)).alias("color_count"))
+
+df.writeStream.format("delta") \
+		.outputMode("complete") \
+		.trigger(once = True) \
+		.option("path" , "/Volumes....../data") \
+		.option("checkpointLocation", "/Volumes/workspace/...../checkpoint") \
+		.start()
+```
+
+- **Output**
+```bash
++-------+-----------------------------------------------------------------------+------------+
+| color | window                                                                | color_count|
++-------+-----------------------------------------------------------------------+------------+
+| green | {"start":"2025-01-01T11:10:00.000Z","end":"2025-01-01T11:20:00.000Z"} | 1          |
+| red   | {"start":"2025-01-01T11:10:00.000Z","end":"2025-01-01T11:20:00.000Z"} | 1          |
++-------+-----------------------------------------------------------------------+------------+
+```
+
+- Now we Add new Value / new data at Time -> ` 11:07 `
+
+```sql
+INSERT INTO workspace.stream.windowtbl
+VALUES
+('green', '2025-01-01T11:07:00.000+00:00')
+```
+
+- Output
+```bash
++-------+-----------------------------------------------------------------------+------------+
+| color | window                                                                | color_count|
++-------+-----------------------------------------------------------------------+------------+
+| green | {"start":"2025-01-01T11:10:00.000Z","end":"2025-01-01T11:20:00.000Z"} | 2          |
+| red   | {"start":"2025-01-01T11:10:00.000Z","end":"2025-01-01T11:20:00.000Z"} | 1          |
++-------+-----------------------------------------------------------------------+------------+
+```
+
+- Now we Add new Value / new data at Time -> ` 11:12 `
+```sql
+INSERT INTO workspace.stream.windowtbl
+VALUES
+('green', '2025-01-01T11:12:00.000+00:00')
+```
+
+- Output
+```bash
++-------+-----------------------------------------------------------------------+------------+
+| color | window                                                                | color_count|
++-------+-----------------------------------------------------------------------+------------+
+| green | {"start":"2025-01-01T11:10:00.000Z","end":"2025-01-01T11:20:00.000Z"} | 1          |
+| green | {"start":"2025-01-01T11:00:00.000Z","end":"2025-01-01T11:10:00.000Z"} | 2          |
+| red   | {"start":"2025-01-01T11:00:00.000Z","end":"2025-01-01T11:10:00.000Z"} | 1          |
++-------+-----------------------------------------------------------------------+------------+
+```
+
+
+### 2) Sliding Window
+
+- ![](../attachments/Pasted%20image%2020260701175953.png)
+- There is overlap and the data will be considered in each window
+
+### 3) Session Window
+
+- The size of the session keeps on increasing based on the Data is arriving
+- Non Fixed size interval
+
+## Watermarks
+
+- Watermarks can we be used to handle data that arrives late
+- Executors save the **state in the memory**, that why even if Data reaches like ( like 11: 15) for the source time window of (11:07 ) , it will still group by the source time window
+- Watermarks  sets a deadline to State in the memory ( cache ), like 24 hrs , 24 days 
+- So this is like setting a Deadline for the late source Data, and the **LATE DATA WILL NOT BE PROCESSED** 
+- If set set watermark as 60 mins and the source data ( source time = 11:07) reached as 12:30 , the data will be skipped
+- Watermark does NOT WORK with complete mode. ( Complete stores the state all the time )

@@ -39,20 +39,15 @@ uvicorn main:app
 ```
 
 Hello World: 
-```
+```python
 from fastapi import FastAPI
 
   
-
 app= FastAPI()
 
-  
-
 @app.get("/")
-
 async def root():
-
-return {"message": "Hello World"}
+	return {"message": "Hello World"}
 ```
 
 - @app.get("/") = is called Path Operation
@@ -81,7 +76,7 @@ GET and POST Request:
 
 ![[Pasted image 20260314160056.png]]
 
-```
+```python
 @app.post("/createposts")
 def create_posts(PayLoad: dict=Body(...)):
 	print(PayLoad)
@@ -376,17 +371,17 @@ NOTE : The `models.py` can create table only once , if you need to make any chan
 
 - `schemas.py` - **content**
 
-```
+```python
 from pydantic import BaseModel
 
 class Post(BaseModel):
 
-# Required Fields
-title: str
-content: str
-
-#Optional Fields with Default Values
-published: bool = True  
+	# Required Fields
+	title: str
+	content: str
+	
+	#Optional Fields with Default Values
+	published: bool = True  
 ```
 
 - Since its a new module , you need to import in main file

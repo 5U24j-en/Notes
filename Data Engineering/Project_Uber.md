@@ -189,11 +189,11 @@ producer.close()
 ## Storage Account - ( ADLS Gen 2 )
 
 - We will now create a Storage account and a Data Lake ADLS Gen 2
-- Name: `rgadlsuber`
+- Name: `rgadlsuber` (new - `stgaccuber`)
 	- ![](../attachments/Pasted%20image%2020260624233017.png)
 - Enable Hierarchical Namespace as it is required for ADLS Gen2 
 	- ![](../attachments/Pasted%20image%2020260624233440.png)
-- 
+
 
 
 ## Azure Data Factory

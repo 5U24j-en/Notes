@@ -275,7 +275,7 @@ DAG: ( AQE NOT DISABLED , hence output is different)
 ```
 df1 = read()
 df2=df1.filter()
-df3=df2.groupBy()
+df3=df1.groupBy()
 ```
 - Spark creates a DAG
 - **And Spark will create df1 each time.**
