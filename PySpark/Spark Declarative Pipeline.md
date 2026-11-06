@@ -109,7 +109,9 @@ def cur_sales():
 
 - A Data Lake , storage
 
-## Streaming Tables - `dp.table`
+## Streaming Tables ( read and write stream ) - 
+
+`dp.table` - This is the general SDP pipeline data
 
 ```python
 @dp.table(name = "src_sales_stream")

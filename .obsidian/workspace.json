@@ -4,21 +4,73 @@
     "type": "split",
     "children": [
       {
-        "id": "cf7554f13881495d",
+        "id": "044ee2f4b8280bd4",
         "type": "tabs",
         "children": [
           {
-            "id": "ab8068145a52ab43",
+            "id": "7ef6efce30083117",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FastAPI/Fast API - 2.md",
+                "file": "Data Engineering/Databricks Lakeflow.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fast API - 2"
+              "title": "Databricks Lakeflow"
+            }
+          },
+          {
+            "id": "b540f49c85ef6d61",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Databricks Asset Bundles.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Databricks Asset Bundles"
+            }
+          },
+          {
+            "id": "eebe0bb10708ed2f",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Databricks Lakeflow Jobs.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Databricks Lakeflow Jobs"
+            }
+          },
+          {
+            "id": "324735df863ff5f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "PySpark/Spark Declarative Pipeline.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Spark Declarative Pipeline"
+            }
+          },
+          {
+            "id": "bcf2ce0c82de7a18",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Data Engineering/Databricks - Asset Bundles.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Databricks - Asset Bundles"
             }
           }
         ]
@@ -81,7 +133,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 393.5
+    "width": 446.5
   },
   "right": {
     "id": "dbc762cc5a1c217d",
@@ -163,14 +215,23 @@
               "icon": "lucide-ghost",
               "title": "advanced-tables-toolbar"
             }
+          },
+          {
+            "id": "626ee6decddbdc15",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -183,57 +244,57 @@
       "bases:Create new base": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "webpage-html-export:Export as HTML": false
+      "webpage-html-export:Export as HTML": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ab8068145a52ab43",
+  "active": "7ef6efce30083117",
   "lastOpenFiles": [
-    "MLOps/upgrad/MLOps.md",
-    "MLOps/Task.md",
-    "MLOps/Hospital_Readmission_MLOps_Report.md",
-    "MLOps/upgrad/MLOPS - GCP session.md",
-    "Databricks/Azure Databricks.md",
-    "Data Engineering/Open Table Format  - Delta Table.md",
+    "Excalidraw/Databricks Lakeflow Jobs.md",
+    "Data Engineering/Databricks - Asset Bundles.md",
+    "Data Engineering/Databricks Lakeflow.md",
+    "Excalidraw/Databricks Asset Bundles.md",
+    "attachments/Screenshot from 2026-11-04 11-58-32.png",
+    "attachments/Screenshot from 2026-11-04 11-54-39.png",
+    "attachments/Pasted image 20261104115219.png",
+    "PySpark/Spark Declarative Pipeline.md",
+    "attachments/Pasted image 20261026182530.png",
+    "Excalidraw/Drawing 2026-10-26 18.21.43.excalidraw.md",
+    "Excalidraw/Libraries/local-library.excalidrawlib",
+    "Excalidraw/Libraries",
+    "attachments/Screenshot from 2026-10-26 18-20-45.png",
+    "attachments/Pasted image 20261026181824.png",
+    "attachments/Screenshot from 2026-10-26 18-16-48.png",
+    "attachments/Pasted image 20261026174154.png",
+    "attachments/Screenshot from 2026-10-26 17-40-49.png",
+    "attachments/Screenshot from 2026-10-19 17-55-15.png",
+    "Designing Data Intensive System/Chapter 1 - Trade Offs of Data Systems.md",
+    "Designing Data Intensive System",
+    "Data Engineering/Untitled.md",
+    "Data Engineering/Untitled 1.md",
+    "FastAPI/Fast API - 1.md",
     "2python/asyncio.md",
     "FastAPI/Fast API - 2.md",
-    "2python/pyspark.md",
-    "PySpark/Apache Spark 2.md",
-    "PySpark/PySpark Streaming.md",
     "PySpark/Apache Spark.md",
-    "FastAPI/Fast API - 1.md",
-    "Data Engineering/Databricks - Asset Bundles.md",
-    "Data Engineering/Project_Uber.md",
-    "PySpark/Spark Declarative Pipeline.md",
-    "Excalidraw/Azure Databricks.md",
-    "attachments/Pasted image 20260707115146.png",
-    "attachments/Pasted image 20260707114458.png",
-    "Excalidraw/Uber Project.md",
-    "attachments/Pasted image 20260707113959.png",
-    "attachments/Adobe Express - file.png",
-    "attachments/Pasted image 20260707113511.png",
-    "Data Engineering/Data Engineering Fundamentals.md",
-    "Data Engineering/Data Modeling - Dimensional Data Model.md",
-    "attachments/Pasted image 20260705191119.png",
-    "attachments/Pasted image 20260705191101.png",
-    "attachments/Pasted image 20260705183237.png",
-    "attachments/Pasted image 20260705182344.png",
-    "attachments/Pasted image 20260705182304.png",
-    "LakeSail",
-    "Cloud Computing/Cloud Computing Upgrad/AWS Cloud Practitioner.md",
-    "Cloud Computing/Cloud Computing Upgrad/AWS CLF - C02 - part 2.md",
-    "Excalidraw/Databricks Project.md",
-    "Excalidraw/Delta Lake.md",
-    "Excalidraw/FastAPI.md",
-    "MLOps/upgrad",
+    "2python/py.md",
+    "2python/pyspark.md",
+    "2python/1python Practice.md",
+    "PySpark/PySpark Streaming.md",
+    "OpenAI/OpenAI Technical Practitioner.md",
+    "Excalidraw/Untitled 1.md",
     "Data Engineering/weather_ETL_apiutil.md",
+    "Excalidraw/git.md",
+    "OpenAI",
+    "Excalidraw/Untitled.md",
+    "5_git/Git.md",
+    "Networking Fundamentals/Network Devices.md",
+    "Networking Fundamentals/OSI Model.md",
+    "5_git",
+    "LakeSail",
+    "MLOps/upgrad",
     "MLOps",
     "3docker",
     "2python",
-    "1SQL",
-    "Deep Learning",
-    "Machine Learning/SVM",
-    "EDML",
-    "DSA",
     "Untitled.canvas",
     "Untitled 1.canvas"
   ]
