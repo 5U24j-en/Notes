@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Data Engineering/Databricks Lakeflow.md",
+                "file": "Data Engineering/Databricks - Asset Bundles.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Databricks Lakeflow"
+              "title": "Databricks - Asset Bundles"
             }
           },
           {
@@ -37,12 +37,14 @@
             "id": "eebe0bb10708ed2f",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Excalidraw/Databricks Lakeflow Jobs.md"
+                "file": "2python/Py OOP.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Databricks Lakeflow Jobs"
+              "icon": "lucide-file",
+              "title": "Py OOP"
             }
           },
           {
@@ -73,7 +75,8 @@
               "title": "Databricks - Asset Bundles"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -248,16 +251,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7ef6efce30083117",
+  "active": "eebe0bb10708ed2f",
   "lastOpenFiles": [
-    "Excalidraw/Databricks Lakeflow Jobs.md",
-    "Data Engineering/Databricks - Asset Bundles.md",
+    "PySpark/Apache Spark.md",
+    "2python/Py OOP.md",
+    "PySpark/Apache Spark 2.md",
+    "PySpark/JVM Memory - Stacks and Heaps.md",
+    "PySpark/PySpark Streaming.md",
+    "PySpark/Spark Declarative Pipeline.md",
+    "Data Engineering/Open Table Format  - Delta Table.md",
+    "Data Engineering/Kafka.md",
     "Data Engineering/Databricks Lakeflow.md",
+    "Data Engineering/Data Engineering Fundamentals.md",
+    "Data Engineering/Data Modeling - Dimensional Data Model.md",
+    "Excalidraw/Databricks Lakeflow Jobs.md",
     "Excalidraw/Databricks Asset Bundles.md",
+    "Data Engineering/Databricks - Asset Bundles.md",
     "attachments/Screenshot from 2026-11-04 11-58-32.png",
     "attachments/Screenshot from 2026-11-04 11-54-39.png",
     "attachments/Pasted image 20261104115219.png",
-    "PySpark/Spark Declarative Pipeline.md",
     "attachments/Pasted image 20261026182530.png",
     "Excalidraw/Drawing 2026-10-26 18.21.43.excalidraw.md",
     "Excalidraw/Libraries/local-library.excalidrawlib",
@@ -275,20 +287,12 @@
     "FastAPI/Fast API - 1.md",
     "2python/asyncio.md",
     "FastAPI/Fast API - 2.md",
-    "PySpark/Apache Spark.md",
     "2python/py.md",
     "2python/pyspark.md",
     "2python/1python Practice.md",
-    "PySpark/PySpark Streaming.md",
     "OpenAI/OpenAI Technical Practitioner.md",
     "Excalidraw/Untitled 1.md",
-    "Data Engineering/weather_ETL_apiutil.md",
-    "Excalidraw/git.md",
     "OpenAI",
-    "Excalidraw/Untitled.md",
-    "5_git/Git.md",
-    "Networking Fundamentals/Network Devices.md",
-    "Networking Fundamentals/OSI Model.md",
     "5_git",
     "LakeSail",
     "MLOps/upgrad",
